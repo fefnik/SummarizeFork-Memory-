@@ -1,0 +1,14 @@
+{
+    "display_name": "SummarizeFork (Memory)",
+    "loading_order": 9,
+    "requires": [],
+    "optional": [
+        "summarize"
+    ],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Cohee#1207, Fefnik",
+    "version": "1.1.0",
+    "homePage": "https://github.com/fefnik/Silly-Tavern-SummarizeFork",
+    "generate_interceptor": "memory_interceptor"
+}
